@@ -133,12 +133,12 @@ export function MatchPreviewModal({ preview, onConfirm, onClose, onConfirmed }: 
                 className="relative z-10 mx-4 flex max-h-[85vh] w-full max-w-2xl flex-col rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-slate-700 dark:bg-slate-800"
             >
                 {/* Header */}
-                <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4 dark:border-slate-700/60">
-                    <div>
+                <div className="flex items-center justify-between gap-3 border-b border-slate-100 px-6 py-4 dark:border-slate-700/60">
+                    <div className="min-w-0">
                         <h2 id={titleId} className="text-lg font-semibold text-slate-900 dark:text-slate-100">
                             Match Preview
                         </h2>
-                        <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400">
+                        <p className="mt-0.5 truncate text-sm text-slate-500 dark:text-slate-400" title={preview.fileName}>
                             {preview.fileName}
                         </p>
                     </div>
@@ -146,7 +146,7 @@ export function MatchPreviewModal({ preview, onConfirm, onClose, onConfirmed }: 
                         onClick={onClose}
                         aria-label="Close"
                         title="Close"
-                        className="rounded-lg p-2 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-500 dark:hover:bg-slate-700 dark:hover:text-slate-300"
+                        className="shrink-0 rounded-lg p-2 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-500 dark:hover:bg-slate-700 dark:hover:text-slate-300"
                     >
                         <X size={18} />
                     </button>
