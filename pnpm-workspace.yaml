@@ -4,7 +4,8 @@ packages:
 overrides:
   '@babel/core': 7.29.6
   brace-expansion: 5.0.12
-  minimatch@10.2.5: 11.0.1
+  minimatch@10.2.5: 11.0.7
+  'cross-spawn@>=7.0.0 <7.1.0': 7.1.2
   nanoid: 3.3.18
   postcss: 8.5.23
   source-map-js: 1.2.2
@@ -17,6 +18,8 @@ minimumReleaseAgeIgnoreMissingTime: false
 # Only add exact package@version entries for vulnerability patches, such as
 # versions selected by `pnpm audit --fix`.
 minimumReleaseAgeExclude:
+  - cross-spawn@7.1.2
+  - minimatch@11.0.7
   - postcss@8.5.23
   - brace-expansion@5.0.12
   - nanoid@3.3.18
